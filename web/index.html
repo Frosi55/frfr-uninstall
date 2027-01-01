@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>FrFr Uninstall</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand"><div class="logo" data-icon="trash"></div><span>FrFr Uninstall</span></div>
+    <div class="pills">
+      <button id="lang" class="btn small lang"></button>
+      <div class="seg theme">
+        <button data-theme="light" data-tt="theme.light" data-icon="sun"></button>
+        <button data-theme="auto" data-tt="theme.auto" data-icon="auto"></button>
+        <button data-theme="dark" data-tt="theme.dark" data-icon="moon"></button>
+      </div>
+    </div>
+  </header>
+  <div class="body">
+    <aside class="side">
+      <nav class="nav" id="nav">
+        <button data-view="apps" class="on"><i data-icon="trash"></i><span data-t="nav.apps"></span></button>
+        <button data-view="settings"><i data-icon="gear"></i><span data-t="settings"></span></button>
+        <button data-view="accounts"><i data-icon="user"></i><span data-t="accounts"></span></button>
+      </nav>
+      <div class="side-note"><i data-icon="shield"></i><p data-t="safe"></p></div>
+    </aside>
+    <main class="main">
+      <section id="v-apps" class="view"></section>
+      <section id="v-settings" class="view hidden">
+        <div class="head"><div><h1 data-t="settings"></h1></div></div>
+        <div class="scroll">
+          <div class="group-box">
+            <div class="set-row"><b data-t="setTheme"></b><div class="seg"><button data-theme="light" data-t="theme.light"></button><button data-theme="auto" data-t="theme.auto"></button><button data-theme="dark" data-t="theme.dark"></button></div></div>
+            <div class="set-row"><b data-t="setLang"></b><div class="seg"><button data-lang="en">English</button><button data-lang="ar">العربية</button></div></div>
+          </div>
+          <div id="options"></div>
+          <p class="muted small version" id="version"></p>
+        </div>
+      </section>
+      <section id="v-accounts" class="view hidden">
+        <div class="head"><div><h1 data-t="accounts"></h1><p class="muted" data-t="acc.sub"></p></div></div>
+        <div class="scroll"><div class="accounts" id="accountList"></div></div>
+      </section>
+    </main>
+  </div>
+</div>
+<div id="modal"></div>
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="icons.js"></script>
+<script src="i18n.js"></script>
+<script src="base.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
